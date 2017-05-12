@@ -9,6 +9,14 @@
 
 - [Kiev Poker hand evaluator](http://suffe.cool/poker/evaluator.html)
 
+## Machine learning libraries
+
+### python
+
+- [Theano (deep learning)](http://deeplearning.net/software/theano/)
+- [Tensorflow (deep learning)](https://www.tensorflow.org/)
+- [Sklearn, supervised and unsupervised ML](http://scikit-learn.org/stable/)
+
 ## Other resources
 
 - [Udacity: design of computer programs](https://www.udacity.com/course/design-of-computer-programs--cs212)
